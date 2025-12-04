@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ExternalStorageConfigurationManager" enabled="true" />
   <component name="MavenProjectsManager">
@@ -7,6 +6,7 @@
         <option value="$PROJECT_DIR$/User Service/pom.xml" />
         <option value="$PROJECT_DIR$/Product Catalog Service/pom.xml" />
         <option value="$PROJECT_DIR$/service-registry/pom.xml" />
+        <option value="$PROJECT_DIR$/API-gateway/pom.xml" />
       </list>
     </option>
   </component>
