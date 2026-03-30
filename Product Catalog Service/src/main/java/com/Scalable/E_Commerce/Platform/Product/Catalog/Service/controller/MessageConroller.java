@@ -8,15 +8,16 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("api/product")
+@RequestMapping("/api/product")
 @RefreshScope
 public class MessageConroller {
 
     @Value("${spring.boot.message}")
     private String message ;
 
-    @GetMapping("message")
+    @GetMapping("/message")
     public String getMessage() {
+        System.out.println("API CALllllllllllllllll");
     return message;
 }
 }

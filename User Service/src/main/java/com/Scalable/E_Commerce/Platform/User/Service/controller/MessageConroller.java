@@ -16,6 +16,6 @@ public class MessageConroller {
 
     @GetMapping("message")
     public String getMessage() {
-    return message;
+    return "Message from Spring Boot " + message;
 }
 }
