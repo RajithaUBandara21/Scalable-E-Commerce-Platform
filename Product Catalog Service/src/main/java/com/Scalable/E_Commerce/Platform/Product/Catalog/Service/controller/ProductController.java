@@ -9,20 +9,26 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("api/product")
-
+@RequestMapping("/api/product")
 public class ProductController {
+
     @Autowired
     private ProductService productService;
 
     @PostMapping("addProduct")
-    public ResponseEntity<ProductDTO> saveProduct(@RequestBody ProductDTO productDTO) {
+    public ResponseEntity<ProductDTO> saveProduct(
+            @RequestBody ProductDTO productDTO,
+            @RequestHeader(value = "X-Auth-User", required = false) String authUser,
+            @RequestHeader(value = "X-Auth-Role", required = false) String authRole) {
         ProductDTO productDTO1 = productService.addProduct(productDTO);
         return ResponseEntity.ok(productDTO1);
     }
 
     @GetMapping("getProduct/{id}")
-    public ResponseEntity<ProductDTO> getUser(@PathVariable Integer id) {
+    public ResponseEntity<ProductDTO> getUser(
+            @PathVariable Integer id,
+            @RequestHeader(value = "X-Auth-User", required = false) String authUser,
+            @RequestHeader(value = "X-Auth-Role", required = false) String authRole) {
         ProductDTO productDTO = productService.getProduct(id);
         return ResponseEntity.ok(productDTO);
     }

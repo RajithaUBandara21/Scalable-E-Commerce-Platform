@@ -3,9 +3,7 @@ package com.Scalable.E_Commerce.Platform.User.Service.controller;
 import com.Scalable.E_Commerce.Platform.User.Service.dto.UserProductDTO;
 import com.Scalable.E_Commerce.Platform.User.Service.dto.UsersDTO;
 import com.Scalable.E_Commerce.Platform.User.Service.service.UserService;
-import org.apache.catalina.User;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 

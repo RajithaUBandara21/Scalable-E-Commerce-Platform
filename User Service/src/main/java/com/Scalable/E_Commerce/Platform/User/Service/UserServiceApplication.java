@@ -25,9 +25,9 @@ public class UserServiceApplication {
 
 
 //Communicate using webclient
-//	@Bean
-//	public WebClient webClient() {
-//		return WebClient.builder().build();
-//	}
+	@Bean
+	public WebClient webClient() {
+		return WebClient.builder().build();
+	}
 
 }
